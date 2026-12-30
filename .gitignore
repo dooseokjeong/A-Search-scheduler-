@@ -1,0 +1,6 @@
+__pycache__/
+simulator/build/
+TGOS_data/
+TGOS_LLM_result.csv
+gemm_simulation.csv
+llm_simulation.csv
